@@ -895,7 +895,7 @@ of system resources such as the CPU.
       The {{PressureObserver/disconnect()}} method steps are:
       <ol class="algorithm">
         <li>
-          [=list/Empty=] |observer|.{{PressureObserver/[[QueuedRecords]]}}.
+          [=list/Empty=] [=this=].{{PressureObserver/[[QueuedRecords]]}}.
         </li>
         <li>
           [=map/Clear=] |this|.{{PressureObserver/[[SampleIntervalMap]]}}.
@@ -958,10 +958,10 @@ of system resources such as the CPU.
       The {{PressureObserver/takeRecords()}} method steps are:
       <ol class="algorithm">
         <li>
-          Let |records| be a [=list/clone=] of |observer|.{{PressureObserver/[[QueuedRecords]]}}.
+          Let |records| be a [=list/clone=] of [=this=].{{PressureObserver/[[QueuedRecords]]}}.
         </li>
         <li>
-          [=list/Empty=] |observer|.{{PressureObserver/[[QueuedRecords]]}}.
+          [=list/Empty=] [=this=].{{PressureObserver/[[QueuedRecords]]}}.
         </li>
         <li>
           Return |records|.
@@ -2544,9 +2544,8 @@ of system resources such as the CPU.
     Additionally it will clear all pending records collected since the last callback was invoked.
   </p>
   <pre class="example js" title="how to tell the observer to stop watching for any state changes">
-    const observer = new PressureObserver(records => { // do something with records. });
+    const observer = new PressureObserver(records => { /* do something with records. */ });
     observer.observe("cpu");
-    observer.observe("gpu");
 
     // some time later...
 
