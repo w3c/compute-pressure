@@ -253,8 +253,8 @@
       expressed in milliseconds.
     </p>
     <p>
-      Interval and frequency are inverses of each other, so the
-      [=requested sampling interval=] can also be expressed as a
+      Interval and frequency are inverses of each other, so a
+      positive [=requested sampling interval=] can also be expressed as a
       <dfn>requested sampling rate</dfn> in Hertz (cycles per second) by
       dividing 1000 by the [=requested sampling interval=] value.
     </p>
@@ -499,7 +499,7 @@
     </li>
     <li>
       a <dfn>[[\SampleIntervalMap]]</dfn> [=ordered map=] of {{PressureSource}} to
-      positive numbers. It represents the sample interval given source type.
+      non-negative integers. It maps each source type to its [=requested sampling interval=].
     </li>
   </ul>
   <p>
@@ -1078,7 +1078,7 @@ of system resources such as the CPU.
     <h3>The <dfn>sampleInterval</dfn> member</h3>
     <p>
       The {{PressureObserverOptions/sampleInterval}} member represents the [=requested sampling
-      interval=] expressed in milliseconds. In the case the value it set to 0, the system will
+      interval=] expressed in milliseconds. When the value is 0, the system will
       only call the {{PressureUpdateCallback}} in the case there is a change to the {{PressureState}}.
     </p>
     <aside class="note">
