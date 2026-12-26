@@ -1149,7 +1149,7 @@ of system resources such as the CPU.
           in milliseconds, within an [=implementation-defined=] range.
         </li>
         <li>
-          [=list/Empty=] the observer.{{PressureObserver/[[ChangesCountMap]]}} map.
+          [=map/Clear=] |observer|.{{PressureObserver/[[ChangesCountMap]]}}.
         </li>
       </ul>
       Run the [=reset observation window=] steps and start a timer to re-run the steps when the observer.{{PressureObserver/[[ObservationWindow]]}}
@@ -1329,11 +1329,14 @@ of system resources such as the CPU.
       |source:PressureSource|, are as follows:
       <ol>
         <li>
-          Increment observer.{{PressureObserver/[[ChangesCountMap]]}}[|source|].
+          Let |count| be |observer|.{{PressureObserver/[[ChangesCountMap]]}}[|source|] [=map/with default=] 0.
         </li>
         <li>
-          Return observer.{{PressureObserver/[[ChangesCountMap]]}}[|source|]
-          &le; observer.{{PressureObserver/[[MaxChangesThreshold]]}}.
+          Set |observer|.{{PressureObserver/[[ChangesCountMap]]}}[|source|] to |count| + 1.
+        </li>
+        <li>
+          Return |observer|.{{PressureObserver/[[ChangesCountMap]]}}[|source|]
+          &le; |observer|.{{PressureObserver/[[MaxChangesThreshold]]}}.
         </li>
       </ol>
     </p>
