@@ -1541,9 +1541,12 @@ of system resources such as the CPU.
           |rawTimestamp| and |relevantGlobal|.
         </li>
         <li>
-          [=list/For each=] |observer:PressureObserver| in |relevantGlobal|'s
+          [=list/For each=] |registration| in |relevantGlobal|'s
           [=registered observer list=] for |source|:
           <ol>
+            <li>
+              Let |observer:PressureObserver| be |registration|'s [=observer=].
+            </li>
             <li>
               If running [=may receive data=] with |observer|
               returns false, [=iteration/continue=].
@@ -1670,7 +1673,7 @@ of system resources such as the CPU.
         Set |relevantGlobal|'s [=pressure observer task queued=] to false.
       </li>
       <li>
-        Let |notifySet| be a new [=set=] of all [=observers=] in
+        Let |notifySet| be a new [=set=] of all [=observers=] of [=registered observers=] in
         |relevantGlobal|’s [=registered observer lists=].
       </li>
       <li>
