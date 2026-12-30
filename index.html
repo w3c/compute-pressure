@@ -638,7 +638,8 @@ of system resources such as the CPU.
       PressureObserver observer
     );
   </pre>
-  This callback will be invoked when the [=pressure state=] changes.
+  This callback is invoked with queued {{PressureRecord}} objects by the
+  [=notify pressure observers=] steps.
 </section>
 
 <section  data-dfn-for="PressureObserver"> <h2>The <a>PressureObserver</a> object</h2>
