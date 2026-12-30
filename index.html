@@ -131,9 +131,9 @@
   <p>
     Utilization of [=processing units=] close to and often reaching 100% can lead to a bad
     user experience, as different tasks are fighting for the processing time.
-    This can lead to slowless, which is especially noticeable with input delay.
+    This can lead to slowness, which is especially noticeable with input delay.
 
-    Further, a prolonged utilization close 100% can cause the [=processing units=] to heat up due to prolonged
+    Further, a prolonged utilization close to 100% can cause the [=processing units=] to heat up due to prolonged
     boosting, which can lead to throttling, resulting in an even worse user experience.
   </p>
   <p>
@@ -532,8 +532,8 @@
 
 <section> <h2>Pressure States</h2>
   <p>
-    <dfn>Pressure states</dfn> represents the minimal set of useful states that allows websites
-    to react to changes in compute and system pressure with minimal degration in quality or service,
+    <dfn>Pressure states</dfn> represent the minimal set of useful states that allows websites
+    to react to changes in compute and system pressure with minimal degradation in quality or service,
     or user experience.
   </p>
   <pre class="idl">
@@ -2522,7 +2522,7 @@ of system resources such as the CPU.
   </p>
   <aside class="note">
     The example uses 'gpu', which could be a potential future addition to the specification. It aims to show
-    that the API is extentable to support other types of pressure in the future
+    that the API is extensible to support other types of pressure in the future
   </aside>
   <pre class="example js" title="How to tell the observer to stop watching for state changes for a specific source">
     const observer = new PressureObserver(records => { /* do something with records. */ });
