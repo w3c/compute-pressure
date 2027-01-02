@@ -582,10 +582,10 @@
 
 <section> <h2>Contributing Factors</h2>
   <p>
-    <dfn>Contributing factors</dfn> represent the underlying hardware and operation system metrics contributing to the
+    <dfn>Contributing factors</dfn> represent the underlying hardware and operating system metrics contributing to the
     current [=pressure state=] and can be [=implementation-defined=].
     <span class="experimental">
-      These may include information about how the metrics relate to operation system processes, allowing an
+      These may include information about how the metrics relate to operating system processes, allowing an
       implementation to estimate the site's contribution to the overall pressure.
     </span>
   </p>
@@ -982,7 +982,7 @@ of system resources such as the CPU.
     </p>
     <aside class="note">
       <p>
-        The attribute property is a merely hint about the [=source types=] the [=user agent=] supports.
+        The attribute property is merely a hint about the [=source types=] the [=user agent=] supports.
         It is not guaranteed pressure observation will work on the underlying operating system or hardware.
         Call {{PressureObserver/observe()}} and check for {{NotSupportedError}} if pressure observation is possible.
       </p>
@@ -2045,8 +2045,8 @@ of system resources such as the CPU.
     predictable ways.
   </p>
   <p>
-    To address this challenge this document defines a [[!WEBDRIVER2]] [=extension
-    commands=] that allows defining and controlling virtual pressure sources that behave
+    To address this challenge this document defines [[!WEBDRIVER2]] [=extension
+    commands=] that allow defining and controlling virtual pressure sources that behave
     like real ones and which can have particular properties and whose readings can be
     entirely defined by users.
   </p>
